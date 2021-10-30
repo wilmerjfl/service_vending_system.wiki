@@ -1,4 +1,4 @@
-graph TD
+`graph TD
     A[Demanda del cliente] -->|Envía la información| B(Creación de un ticket)
     B --> C{Proceso de gestión de tickets}
     C -->| | D[Puede resolver por si mismo el inconveniente?]
@@ -11,4 +11,4 @@ graph TD
     J -->| | K[Si]
     K -->| | M[Se cierra el caso]
     J -->| | L[No]
-    L -->| Se devuelve el feedback al agente | H
+    L -->| Se devuelve el feedback al agente | H`
